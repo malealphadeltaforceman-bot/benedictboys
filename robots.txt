@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://malealphadeltaforceman-bot.github.io/benedictboys/index.html

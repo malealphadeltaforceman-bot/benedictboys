@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  The Benedict Boys — RSS 2.0 / iTunes-ready skeleton.
+  Do not submit this feed to Apple or Spotify until episode one
+  (and a real enclosure URL) exist. Replace PLACEHOLDER values.
+  When using Spotify for Creators or another host, that host's
+  feed can replace this file.
+-->
+<rss version="2.0"
+     xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>The Benedict Boys</title>
+    <link>https://malealphadeltaforceman-bot.github.io/benedictboys/</link>
+    <language>en</language>
+    <copyright>The Benedict Boys</copyright>
+    <description>An international conversation show about science, culture, creativity, and everyday life. From the Gulf to Tokyo — conversations in harmony with the world.</description>
+    <itunes:summary>An international conversation show about science, culture, creativity, and everyday life. From the Gulf to Tokyo — conversations in harmony with the world.</itunes:summary>
+    <itunes:author>The Benedict Boys</itunes:author>
+    <itunes:owner>
+      <itunes:name>The Benedict Boys</itunes:name>
+      <itunes:email>hello@thebenedictboys.com</itunes:email>
+    </itunes:owner>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:type>episodic</itunes:type>
+    <itunes:category text="Society &amp; Culture"/>
+    <itunes:category text="Science"/>
+    <itunes:image href="https://malealphadeltaforceman-bot.github.io/benedictboys/cover-3000.jpg"/>
+    <image>
+      <url>https://malealphadeltaforceman-bot.github.io/benedictboys/cover-3000.jpg</url>
+      <title>The Benedict Boys</title>
+      <link>https://malealphadeltaforceman-bot.github.io/benedictboys/</link>
+    </image>
+    <atom:link href="https://malealphadeltaforceman-bot.github.io/benedictboys/feed.xml" rel="self" type="application/rss+xml"/>
+    <!--
+    <item>
+      <title>Episode 1: A table between two shores</title>
+      <description>PLACEHOLDER</description>
+      <pubDate>PLACEHOLDER, e.g. Mon, 11 Jan 2027 10:00:00 -0600</pubDate>
+      <guid isPermaLink="false">PLACEHOLDER-guid</guid>
+      <enclosure url="PLACEHOLDER.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>00:00:00</itunes:duration>
+      <itunes:episode>1</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    -->
+  </channel>
+</rss>
