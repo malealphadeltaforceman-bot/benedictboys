@@ -183,22 +183,25 @@ header.site.scrolled .lang{color:var(--gold);border-color:rgba(243,234,223,.35)}
 .card h3{margin-bottom:.35rem}
 .card p{margin:.2rem 0 0;color:var(--muted)}
 .hosts{display:grid;gap:1rem}
-.route{list-style:none;margin:1.5rem 0 1.6rem;padding:0;display:grid;gap:1.3rem}
-.route li{position:relative;padding-left:1.7rem}
-.route h3{margin:0;font-size:1.45rem}
-.route p{margin:.3rem 0 0}
-.route li::before{
-  content:"";position:absolute;left:.28rem;top:.55rem;bottom:-1.5rem;
-  width:1px;background:var(--gold);
+.route{list-style:none;margin:1.6rem 0 1.4rem;padding:0;display:grid}
+.route li{position:relative;display:grid;grid-template-columns:2.5rem 1fr;gap:.85rem;padding-bottom:1.35rem}
+.route li:last-child{padding-bottom:0}
+.route h3{margin:0;font-size:1.55rem}
+.route p{margin:.25rem 0 0}
+.map-dot{
+  width:2.5rem;height:2.5rem;border-radius:50%;background:var(--gold);color:var(--ink);
+  display:grid;place-items:center;font-family:Fraunces,serif;font-weight:500;position:relative;z-index:1;
 }
-.route li:last-child::before{display:none}
-.route li::after{
-  content:"";position:absolute;left:0;top:.35rem;width:.62rem;height:.62rem;
-  border-radius:50%;border:2px solid var(--gold);background:var(--paper);box-sizing:border-box;
+.map-who{
+  margin:0 0 .15rem;color:var(--gold-text);letter-spacing:.14em;text-transform:uppercase;
+  font-size:.72rem;font-weight:500;
 }
-.mission .route h3{color:var(--cream)}
-.mission .route p{color:rgba(243,234,223,.82)}
-.mission .route li::after{background:var(--ink)}
+.route li:not(:last-child)::before{
+  content:"";position:absolute;left:1.2rem;top:2.5rem;bottom:0;width:2px;background:var(--gold);
+}
+.mission .route h3,.mission .map-who{color:var(--cream)}
+.mission .map-who{color:var(--gold)}
+.mission .route p{color:rgba(243,234,223,.86)}
 .mission .lede{margin-top:1.4rem}
 .host-card{
   background:var(--card);border:1px solid var(--line);
@@ -308,11 +311,12 @@ footer .kicker{color:var(--gold)}
   .poster img{min-height:100%;height:100%}
   nav.links{gap:.4rem 1.15rem}
   .hosts{grid-template-columns:repeat(3,1fr)}
-  .route{grid-template-columns:repeat(3,1fr);gap:1.6rem}
-  .route li{padding:1.7rem .4rem 0 0}
-  .route li::before{left:.3rem;right:-1.6rem;top:.62rem;bottom:auto;height:1px;width:auto}
-  .route li:last-child::before{display:none}
-  .route li::after{top:.32rem}
+  .route{grid-template-columns:repeat(3,minmax(0,1fr));gap:1.4rem;padding-top:3.2rem}
+  .route li{display:block;padding:0 1rem 0 0}
+  .route li:not(:last-child)::before{
+    left:1.25rem;right:calc(-1.4rem - 1.25rem);top:-2.05rem;bottom:auto;width:auto;height:2px;
+  }
+  .map-dot{position:absolute;top:-3.2rem;left:0}
 }
 @media (max-width:719px){
   .nav{flex-wrap:wrap}
