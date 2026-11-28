@@ -128,6 +128,14 @@ h3{font-size:1.25rem;margin:0 0 .5rem}
 .host img{width:100%;border-radius:14px;background:var(--ink)}
 .host p{margin:.4rem 0 0;color:var(--stone);font-size:.95rem}
 .host h3{margin:.8rem 0 .2rem}
+.host-social{margin:.2rem 0 0;font-size:.92rem}
+.card.dark a{color:var(--gold)}
+.upcoming{
+  display:grid;gap:1rem;align-items:center;
+  background:#fffdf8;border:1px solid rgba(5,17,43,.08);
+  border-radius:var(--radius);padding:1.1rem;margin-top:1.4rem;
+}
+.upcoming img{width:100%;max-width:200px;border-radius:14px;background:var(--ink)}
 .placeholder-note{font-size:.82rem;color:var(--stone);font-style:italic}
 .episodes{display:grid;gap:1rem}
 .episode{
@@ -169,7 +177,8 @@ ul.plain{padding-left:1.1rem}
   .hero{padding:3.2rem 0 4rem}
   .hero-grid{grid-template-columns:1.05fr .95fr;gap:2.5rem}
   .cards{grid-template-columns:repeat(3,1fr)}
-  .hosts{grid-template-columns:repeat(3,1fr)}
+  .hosts{grid-template-columns:repeat(2,1fr)}
+  .upcoming{grid-template-columns:200px 1fr}
   .split{grid-template-columns:1.1fr .9fr}
   .episode{grid-template-columns:1fr 1fr;align-items:center}
   nav.links{gap:.3rem 1.1rem}
