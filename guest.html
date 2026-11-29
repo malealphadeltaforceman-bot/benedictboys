@@ -4,17 +4,18 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Be a guest — The Benedict Boys</title>
-  <meta name="description" content="Ask to be a guest on The Benedict Boys, in English or Japanese.">
+  <meta name="description" content="Ask to sit down with The Benedict Boys, in English or Japanese. A conversation, not a lecture.">
   <link rel="canonical" href="https://malealphadeltaforceman-bot.github.io/benedictboys/guest.html">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Be a guest — The Benedict Boys">
-  <meta property="og:description" content="Ask to be a guest on The Benedict Boys, in English or Japanese.">
+  <meta property="og:description" content="Makers, scientists, teachers, musicians. English, Japanese, or both. The form opens an email draft. It does not use a server.">
   <meta property="og:url" content="https://malealphadeltaforceman-bot.github.io/benedictboys/guest.html">
   <meta property="og:image" content="https://malealphadeltaforceman-bot.github.io/benedictboys/og-image.jpg">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Be a guest — The Benedict Boys">
-  <meta name="twitter:description" content="Ask to be a guest on The Benedict Boys, in English or Japanese.">
+  <meta name="twitter:description" content="Bring the thing that took you years. English, Japanese, or both.">
   <meta name="twitter:image" content="https://malealphadeltaforceman-bot.github.io/benedictboys/og-image.jpg">
+  <meta name="theme-color" content="#05112B">
   <link rel="icon" href="favicon.ico" sizes="any">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -42,66 +43,90 @@
   </nav>
 </div></header>
 
-<main id="main"><section><div class="wrap split">
-  <div>
-    <p class="kicker">Be a guest</p>
-    <h2 data-i18n="guest.lead">We are looking for makers, scientists, teachers, musicians, and people who have learned something slowly. English, Japanese, or both.</h2>
-    <p>A conversation, not a lecture. We will send a one-page sheet, a short questionnaire, and — after an attorney reviews it — a recording release. You will have a chance to look at a cut that features you, on a timetable we agree in writing.</p>
-    <p class="form-note">This form does not use a server. It opens a draft in your email app, addressed to <strong>hello@thebenedictboys.com</strong> (that inbox will be opened when the domain is registered; if a draft fails, write to the host who invited you). An optional free service such as Formspree or a Google Form can replace this later, after funding, without changing the questions.</p>
-    <form id="guest-form" data-subject="Guest request — The Benedict Boys">
-      <label>Name / お名前 <input name="Name" required autocomplete="name"></label>
-      <label>Email / メール <input name="Email" type="email" required autocomplete="email"></label>
-      <label>City and country / 都市・国 <input name="Location" required></label>
-      <label>Optional affiliation / 所属（任意） <input name="Affiliation"></label>
-      <label>Language / 言語
-        <select name="Language">
-          <option>English</option>
-          <option>日本語</option>
-          <option>Both / 両方</option>
-        </select>
-      </label>
-      <label>What would you like to talk about? / お話したいこと
-        <textarea name="Topic" required></textarea>
-      </label>
-      <label>Links (site, work, handles) / リンク <input name="Links"></label>
-      <div class="actions">
-        <button class="btn btn-ink" type="submit" data-i18n="form.send">Open email draft</button>
-        <button class="btn btn-line" type="reset" data-i18n="form.reset">Clear</button>
+<main id="main" tabindex="-1">
+  <header class="page-hero"><div class="wrap">
+    <p class="kicker" data-i18n="guest.kicker">Be a guest</p>
+    <h1 data-i18n="guest.title">Bring the thing that took you years.</h1>
+    <p class="lede" data-i18n="guest.lead">Makers, scientists, teachers, musicians, and people who learned something slowly. English, Japanese, or both.</p>
+  </div></header>
+
+  <section class="section"><div class="wrap split">
+    <div>
+      <p data-i18n="guest.body">A conversation, not a lecture. We will send a one-page sheet, a short questionnaire, and — after an attorney reviews it — a recording release. You will see a cut that features you, on a timetable we agree in writing.</p>
+      <p class="form-note" data-i18n="guest.note">This form does not use a server. It opens a draft in your mail app to hello@thebenedictboys.com. That inbox opens when the domain is registered. If a draft fails, write to the host who invited you.</p>
+      <form id="guest-form" class="stack" data-subject="Guest request — The Benedict Boys">
+        <label class="field">Name / お名前 <input name="Name" required autocomplete="name"></label>
+        <label class="field">Email / メール <input name="Email" type="email" required autocomplete="email"></label>
+        <label class="field">City and country / 都市・国 <input name="Location" required></label>
+        <label class="field">Optional affiliation / 所属（任意） <input name="Affiliation"></label>
+        <label class="field">Language / 言語
+          <select name="Language">
+            <option>English</option>
+            <option>日本語</option>
+            <option>Both / 両方</option>
+          </select>
+        </label>
+        <label class="field">What would you like to talk about? / お話したいこと
+          <textarea name="Topic" required></textarea>
+        </label>
+        <label class="field">Links (site, work, handles) / リンク <input name="Links"></label>
+        <div class="actions">
+          <button class="btn btn-ink" type="submit" data-i18n="form.send">Open email draft</button>
+          <button class="btn btn-line" type="reset" data-i18n="form.reset">Clear</button>
+        </div>
+      </form>
+    </div>
+    <aside class="aside-stack">
+      <div class="card">
+        <h3 data-i18n="guest.expect">What to expect</h3>
+        <ul class="plain">
+          <li data-i18n="guest.m1">A published interview is typically 45–70 minutes.</li>
+          <li data-i18n="guest.m2">Remote or in person.</li>
+          <li data-i18n="guest.m3">Please record a local backup if you can.</li>
+          <li data-i18n="guest.m4">No surprise video if we agreed to audio only.</li>
+        </ul>
       </div>
-    </form>
-  </div>
-  <aside>
-    <div class="card">
-      <h3>What to expect</h3>
+      <div class="card">
+        <h3 data-i18n="guest.jp.t">日本語でもどうぞ</h3>
+        <p data-i18n="guest.jp.b">ゲストのご相談は日本語で書いていただいて構いません。公開する日本語は、ネイティブの確認を経てから使います。</p>
+      </div>
+      <div class="card">
+        <h3 data-i18n="guest.ep2.t">How a guest fits</h3>
+        <p data-i18n="guest.ep2.b">Any two of the three hosts can record. A guest joins when one is arranged. Episode 2 is a host conversation: Johnny leads a robotics deep dive. The Tokyo guest for episode 3 is still to be announced.</p>
+      </div>
+    </aside>
+  </div></section>
+</main>
+
+<footer class="site">
+  <div class="wrap footer-grid">
+    <div>
+      <p class="brand-name">The Benedict <em>Boys</em></p>
+      <p data-i18n="footer.place">Pensacola · Germany · Tokyo</p>
+      <p><a href="feed.xml" data-i18n="footer.rss">RSS</a></p>
+    </div>
+    <div>
+      <p class="kicker" data-i18n="sub.label">Subscribe on</p>
+      <ul class="platform-list">
+        <li><span class="platform"><span data-i18n="sub.apple">Apple Podcasts</span> <small data-i18n="eps.soon">Coming soon</small></span></li>
+        <li><span class="platform"><span data-i18n="sub.spotify">Spotify</span> <small data-i18n="eps.soon">Coming soon</small></span></li>
+        <li><span class="platform"><span data-i18n="sub.youtube">YouTube</span> <small data-i18n="eps.soon">Coming soon</small></span></li>
+      </ul>
+      <p class="footer-note" data-i18n="footer.yt">On YouTube, @TheBenedictBoys is taken. Other show handles are still being claimed.</p>
+    </div>
+    <div>
+      <p class="kicker" data-i18n="contact.hosts">Hosts</p>
       <ul class="plain">
-        <li>Typical interview: 45–70 minutes published.</li>
-        <li>Remote or in person.</li>
-        <li>Please record a local backup if you can.</li>
-        <li>No surprise video if we agreed to audio only.</li>
+        <li><a href="https://www.linkedin.com/in/dmpatchanian8" rel="noopener">David Patchanian</a></li>
+        <li><a href="https://www.facebook.com/share/1FWkfmMEjw/" rel="noopener">Julian Wiesbaden</a></li>
+        <li>Johnny Godowski</li>
       </ul>
     </div>
-    <div class="card" style="margin-top:1rem">
-      <h3>日本語でもどうぞ</h3>
-      <p>ゲストのご相談は日本語で書いていただいて構いません。公開する日本語は、ネイティブの確認を経てから使います。</p>
-    </div>
-    <div class="card" style="margin-top:1rem">
-      <h3 data-i18n="guest.ep2.t">Episode 2</h3>
-      <p data-i18n="guest.ep2.b">Johnny Godowski is the guest on episode 2. He is an expert in robotics, possibly with some biblical archaeology topics too.</p>
-    </div>
-  </aside>
-</div></section></main>
-
-<footer class="site"><div class="wrap">
-  <p class="brand-name" style="color:#E8D9C0;margin:0 0 .6rem">The Benedict <em>Boys</em> <span class="dots">···</span></p>
-  <p style="margin:.2rem 0 1rem">Pensacola · Tokyo. <a href="feed.xml">RSS</a> (ready for a host once episode one exists).</p>
-  <ul class="socials">
-    <li><a href="#" rel="noopener">X / Twitter</a> <span class="muted">(handle TBD)</span></li>
-    <li><a href="#" rel="noopener">Instagram</a> <span class="muted">(handle TBD)</span></li>
-    <li><a href="#" rel="noopener">YouTube</a> <span class="muted">(see launch checklist — @TheBenedictBoys is taken)</span></li>
-    <li><a href="#" rel="noopener">Spotify</a> <span class="muted">(coming)</span></li>
-    <li><a href="#" rel="noopener">LinkedIn</a> <span class="muted">(handle TBD)</span></li>
-  </ul>
-  <p class="fine">Produced by Mirai Productions LLC, a Florida company owned by David Patchanian. Hosted by David Patchanian and Julian Wiesbaden. Why “The Benedict Boys”? [placeholder — the team will write the origin of the name here.] Japanese copy is a draft for native review. Temporary site on GitHub Pages; intended domain thebenedictboys.com after funding. © <span data-year></span> Mirai Productions LLC.</p>
-</div></footer>
+  </div>
+  <div class="wrap">
+    <p class="fine"><span data-i18n="footer.fine">Produced by Mirai Productions LLC, a Florida company owned by David Patchanian. Hosted by David Patchanian, Julian Wiesbaden, and Johnny Godowski. Why “The Benedict Boys”? [placeholder — the team will write the origin of the name here.] Japanese copy is a draft for native review. Temporary site on GitHub Pages; intended domain thebenedictboys.com after funding.</span> © <span data-year></span> Mirai Productions LLC.</p>
+  </div>
+</footer>
 <script src="app.js"></script>
-</body></html>
+</body>
+</html>
