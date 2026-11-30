@@ -23,8 +23,8 @@
       "route.pcola.t": "Pensacola",
       "route.pcola.b": "The twilight-zone testbed. David and Julian met here. Johnny stays, and keeps the home table.",
       "route.de.who": "Julian",
-      "route.de.t": "Germany",
-      "route.de.b": "Julian lives here. Once David is in Tokyo, the two of them are both abroad.",
+      "route.de.t": "Wiesbaden, Germany",
+      "route.de.b": "Julian is based in Wiesbaden, Germany. He and David met in Pensacola. Once David is in Tokyo, the two of them are both abroad.",
       "route.tyo.who": "David",
       "route.tyo.t": "Tokyo",
       "route.tyo.b": "David is heading here.",
@@ -40,9 +40,9 @@
       "home.hosts.title": "Three hosts",
       "home.hosts.note": "Produced by Mirai Productions LLC, a Florida company owned by David Patchanian.",
       "host.role": "Host",
-      "host.david": "He brings the international guests. He and Julian met in Pensacola. He is heading to Tokyo. Founder of Chance Robotics LLC. Photo to come.",
-      "host.julian": "Lives in Germany. He and David met in Pensacola. A longer bio, and a photograph, are still to come.",
-      "host.johnny": "A robot scientist: science, guests, and a deep well of knowledge and experience. He stays in Pensacola and keeps the home base of the testbed.",
+      "host.david": "He brings the international guests. He and Julian met in Pensacola. He is heading to Tokyo. Founder of Chance Robotics LLC.",
+      "host.julian": "The medicine voice of the show. Based in Wiesbaden, Hesse, Germany, he works with Helios Kliniken and has medical training through Carl Remigius Medical School. He and David met in Pensacola. He is the Germany stop on the route.",
+      "host.johnny": "The robotics and engineering voice, based in Pensacola. A robotics design engineer with a B.S. in electrical engineering, he worked at IHMC on FastRunner, a DARPA-funded, ostrich-inspired running robot, and later spent about four years at Boardwalk Robotics on 3D design studies for the Nadia humanoid. He designed passive exoskeletons and is a co-inventor on two U.S. patents. He keeps the home base of the testbed, and episode 2 is his deep dive.",
       "host.more": "More about the show",
       "home.eps.kicker": "Coming soon",
       "home.eps.title": "The first three",
@@ -51,7 +51,7 @@
       "ep1.b": "David and Julian open the show on ground they both know: extreme sports, medicine, and technology innovation.",
       "ep2.kicker": "Episode 2 · Coming soon",
       "ep2.t": "Johnny leads",
-      "ep2.b": "Host. A robotics deep dive from Johnny Godowski, possibly with some biblical archaeology too.",
+      "ep2.b": "Host. A robotics deep dive from Johnny C. Godowski, possibly with some biblical archaeology too.",
       "ep3.kicker": "Episode 3 · Coming soon",
       "ep3.t": "Guest to be announced",
       "ep3.b": "A guest from Tokyo. David will meet them and invite them. The name comes later.",
@@ -69,17 +69,16 @@
       "home.cta.b": "The first three episodes are coming soon. If you have a story that belongs at this table, or you only want to say hello, write to us.",
       "about.kicker": "About",
       "about.title": "Signals from the twilight zone.",
-      "about.lead": "Three hosts. A testbed in Pensacola. A table that travels. David and Julian met there. Julian lives in Germany. Johnny stays. David heads to Tokyo.",
+      "about.lead": "Three hosts. A testbed in Pensacola. A table that travels. David and Julian met there. Julian is based in Wiesbaden, Germany. Johnny stays. David heads to Tokyo.",
       "about.mission": "Build the skills and the knowledge in Pensacola, then take them abroad, meet people, and gradually bring them into the fold. Any two hosts can record on schedule. Guests join when arranged. The compass does not move: humanity’s harmony with all of creation, not destruction.",
-      "about.produce": "The show is produced by Mirai Productions LLC, a Florida company owned by David Patchanian. The hosts are David Patchanian, Julian Wiesbaden, and Johnny Godowski.",
+      "about.produce": "The show is produced by Mirai Productions LLC, a Florida company owned by David Patchanian. The hosts are David Patchanian, Julian Comprix, and Johnny C. Godowski.",
       "about.name.t": "Why “The Benedict Boys”?",
       "about.name.b": "[placeholder — the team will write the origin of the name here.]",
       "about.tokyo.t": "Tokyo",
-      "about.tokyo.b": "David is heading to Tokyo, to open an international guest culture with new friends in Japan. Julian is already abroad, in Germany. Johnny keeps Pensacola. Some episodes will be recorded in the field: a workshop, a street, a quiet room.",
+      "about.tokyo.b": "David is heading to Tokyo, to open an international guest culture with new friends in Japan. Julian is already abroad, in Wiesbaden, Germany. Johnny keeps Pensacola. Some episodes will be recorded in the field: a workshop, a street, a quiet room.",
       "about.jp": "A native speaker will review every public Japanese line before we treat it as final. Drafts on this site are marked as such.",
       "about.david": "Host. He and Julian met in Pensacola. Founder of Chance Robotics. He is heading to Tokyo.",
-      "about.johnny": "Host. A robot scientist: knowledge, experience, and new guests. He stays in Pensacola, the home base of the testbed.",
-      "about.photos": "Bios and photographs are placeholders until the team supplies them.",
+      "about.johnny": "Johnny C. Godowski is the robotics and engineering voice of the show, and he keeps Pensacola, the home base of the testbed. A robotics design engineer with a B.S. in electrical engineering and further study in mechanical and civil engineering, he spent years at the Florida Institute for Human and Machine Cognition on FastRunner, a DARPA-funded, ostrich-inspired running robot. The project was featured three times on the Discovery Channel and on FOX’s Nature Knows Best. He built a hand tool for the Atlas humanoid on IHMC’s DARPA Robotics Challenge team, and he is a co-inventor of the FastRunner Limb Articulation System (US 9,283,673, assigned to IHMC). He designed passive exoskeletons, including a self-locking knee and an Achilles linkage, and a prototype was worn and demonstrated by a veteran with Segs4Vets. In 2011 that work made him a Final Four finalist for the Cade Prize for Innovation and Invention. He is also a co-inventor of the Vestibular Dynamic Inclinometer (US 9,524,268, assigned to the UF Research Foundation). About four years at Boardwalk Robotics, an IHMC spin-off, went to 3D design studies for the Nadia humanoid. Earlier he was a supervisory design and drafting intern at McDonnell Douglas Astronautics on a rocket project, did architectural 3D modeling at the University of Florida, and became a licensed private pilot. He is now in CNC machining and welding and fabrication at Pensacola State College, the first student in its Operation Next program, and a research mentor with Xobotix Technologies. What he brings to the microphone is bio-inspired, elastic-wave robotics: exoskeletons that help people walk, flapping-flight aircraft, extreme-sports gear, legged vehicles, disaster-relief humanoids, and missions in space. He loves teaching and public speaking, which is why episode 2 is his robotics deep dive.",
       "guest.kicker": "Be a guest",
       "guest.title": "Bring the thing that took you years.",
       "guest.lead": "Makers, scientists, teachers, musicians, and people who learned something slowly. English, Japanese, or both.",
@@ -111,7 +110,23 @@
       "footer.place": "Pensacola · Germany · Tokyo",
       "footer.rss": "RSS",
       "footer.yt": "On YouTube, @TheBenedictBoys is taken. Other show handles are still being claimed.",
-      "footer.fine": "Produced by Mirai Productions LLC, a Florida company owned by David Patchanian. Hosted by David Patchanian, Julian Wiesbaden, and Johnny Godowski. Why “The Benedict Boys”? [placeholder — the team will write the origin of the name here.] Japanese copy is a draft for native review. Temporary site on GitHub Pages; intended domain thebenedictboys.com after funding.",
+      "footer.fine": "Produced by Mirai Productions LLC, a Florida company owned by David Patchanian. Hosted by David Patchanian, Julian Comprix, and Johnny C. Godowski. Why “The Benedict Boys”? [placeholder — the team will write the origin of the name here.] Japanese copy is a draft for native review. Temporary site on GitHub Pages; intended domain thebenedictboys.com after funding.",
+      "form.name": "Name",
+      "form.email": "Email",
+      "form.reason": "Reason",
+      "form.reason.hello": "Just saying hello",
+      "form.reason.press": "Press / partnership",
+      "form.reason.news": "Newsletter interest",
+      "form.reason.else": "Something else",
+      "form.message": "Message",
+      "form.city": "City and country",
+      "form.affil": "Optional affiliation",
+      "form.lang": "Language",
+      "form.lang.en": "English",
+      "form.lang.ja": "日本語",
+      "form.lang.both": "Both",
+      "form.topic": "What would you like to talk about?",
+      "form.links": "Links (site, work, handles)",
       "jp.banner": "Japanese text on this site is a draft awaiting native review (要ネイティブ確認)."
     },
     ja: {
@@ -136,8 +151,8 @@
       "route.pcola.t": "ペンサコーラ",
       "route.pcola.b": "トワイライトゾーンの実験場。David と Julian はここで出会いました。Johnny は残り、ホームのテーブルを守ります。",
       "route.de.who": "Julian",
-      "route.de.t": "ドイツ",
-      "route.de.b": "Julian が暮らす場所。David が東京に向かうと、この二人はどちらも海外にいます。",
+      "route.de.t": "ヴィースバーデン、ドイツ",
+      "route.de.b": "Julian の拠点は、ドイツのヴィースバーデンです。David とはペンサコーラで出会いました。David が東京に向かうと、この二人はどちらも海外にいます。",
       "route.tyo.who": "David",
       "route.tyo.t": "東京",
       "route.tyo.b": "David はここへ向かいます。",
@@ -153,9 +168,9 @@
       "home.hosts.title": "三人のホスト",
       "home.hosts.note": "制作は、David Patchanian が所有するフロリダ州の会社、ミライ・プロダクションズ LLC です。",
       "host.role": "ホスト",
-      "host.david": "国際的なゲストを迎えます。Julian とはペンサコーラで出会いました。東京へ向かいます。Chance Robotics LLC の創業者。写真はこれから。",
-      "host.julian": "ドイツに住んでいます。David とはペンサコーラで出会いました。より長い紹介と写真は、これから。",
-      "host.johnny": "ロボットの科学者。科学とゲスト、そして深い知識と経験。ペンサコーラに残り、実験場の拠点を守ります。",
+      "host.david": "国際的なゲストを迎えます。Julian とはペンサコーラで出会いました。東京へ向かいます。Chance Robotics LLC の創業者。",
+      "host.julian": "番組の医学の声。ドイツ、ヘッセン州ヴィースバーデンを拠点に、Helios Kliniken に関わり、Carl Remigius Medical School で医学の訓練を受けています。David とはペンサコーラで出会いました。旅路では、ドイツの停留所です。",
+      "host.johnny": "番組のロボティクスと工学の声。拠点はペンサコーラ。電気工学の学士を持つロボティクス設計エンジニアです。フロリダ人間・機械認知研究所（IHMC）では、ダチョウに着想を得た走行ロボットで、DARPA の資金による FastRunner に取り組み、その後 IHMC 発の Boardwalk Robotics で約4年、人型ロボット Nadia の3D設計研究に携わりました。パッシブ型外骨格を設計し、米国特許2件の共同発明者です。実験場の拠点を守り、第2回はその深掘りです。",
       "host.more": "番組について、もっと",
       "home.eps.kicker": "まもなく",
       "home.eps.title": "最初の三回",
@@ -164,7 +179,7 @@
       "ep1.b": "David と Julian が、二人がよく知る場所から番組を開きます。エクストリームスポーツ、医学、そして技術のイノベーション。",
       "ep2.kicker": "第2回 · まもなく",
       "ep2.t": "Johnny が導く",
-      "ep2.b": "ホスト。Johnny Godowski によるロボティクスの深掘り。聖書考古学の話題も、もしかすると含まれます。",
+      "ep2.b": "ホスト。ジョニー・C・ゴドウスキーによるロボティクスの深掘り。聖書考古学の話題も、もしかすると含まれます。",
       "ep3.kicker": "第3回 · まもなく",
       "ep3.t": "ゲストは後日発表",
       "ep3.b": "東京からのゲスト。David が会い、招きます。名前はこれから。",
@@ -182,17 +197,16 @@
       "home.cta.b": "最初の三回は、まもなくです。このテーブルにふさわしい話がある方も、ただ挨拶をしたい方も、書いてください。",
       "about.kicker": "番組について",
       "about.title": "トワイライトゾーンからの合図。",
-      "about.lead": "ホストは三人。実験場はペンサコーラ。テーブルは旅をします。David と Julian はそこで出会いました。Julian はドイツに住み、Johnny は残り、David は東京へ向かいます。",
+      "about.lead": "ホストは三人。実験場はペンサコーラ。テーブルは旅をします。David と Julian はそこで出会いました。Julian はドイツのヴィースバーデンを拠点にし、Johnny は残り、David は東京へ向かいます。",
       "about.mission": "技と知識はペンサコーラで築き、それから海外へ運び、人に会い、少しずつ輪に招き入れます。ホストはいつでも二人で収録できます。ゲストは、手配ができてから加わります。羅針盤は動きません。創造のすべてとの調和であって、破壊ではない。",
-      "about.produce": "制作は、David Patchanian が所有するフロリダ州の会社、ミライ・プロダクションズ LLC。ホストは David Patchanian、Julian Wiesbaden、Johnny Godowski。",
+      "about.produce": "制作は、David Patchanian が所有するフロリダ州の会社、ミライ・プロダクションズ LLC。ホストは David Patchanian、ジュリアン・コンプリックス、ジョニー・C・ゴドウスキー。",
       "about.name.t": "なぜ “The Benedict Boys”？",
       "about.name.b": "[プレースホルダ — 名前の由来は、チームがここに書きます。]",
       "about.tokyo.t": "東京",
-      "about.tokyo.b": "David は東京へ向かい、日本の新しい友人とともに、国際的なゲストの文化を開きます。Julian はすでに海外、ドイツにいます。Johnny はペンサコーラを守ります。一部の回は現場で録ります。工房、街、静かな部屋。",
+      "about.tokyo.b": "David は東京へ向かい、日本の新しい友人とともに、国際的なゲストの文化を開きます。Julian はすでに海外、ドイツのヴィースバーデンにいます。Johnny はペンサコーラを守ります。一部の回は現場で録ります。工房、街、静かな部屋。",
       "about.jp": "公開する日本語は、ネイティブの確認を経てから最終版にします。このサイトの草案には、その旨を記しています。",
       "about.david": "ホスト。Julian とはペンサコーラで出会いました。Chance Robotics の創業者。東京へ向かいます。",
-      "about.johnny": "ホスト。ロボットの科学者。知識と経験、そして新しいゲスト。ペンサコーラに残り、実験場の拠点を守ります。",
-      "about.photos": "紹介文と写真は、チームが用意するまでの仮のものです。",
+      "about.johnny": "ジョニー・C・ゴドウスキーは、番組のロボティクスと工学の声です。ペンサコーラに残り、実験場の拠点を守ります。電気工学の学士に加え、機械工学と土木工学を長く学んだロボティクス設計エンジニアです。フロリダ人間・機械認知研究所（IHMC）では何年も、ダチョウに着想を得た走行ロボット、DARPA の資金による FastRunner に取り組みました。この計画はディスカバリー・チャンネルで3回、FOX の Nature Knows Best で紹介されました。IHMC の DARPA ロボティクス・チャレンジのチームでは、人型ロボット Atlas のための手工具を作りました。FastRunner Limb Articulation System（米国特許第9,283,673号、権利者は IHMC）の共同発明者です。パッシブ型外骨格も設計し、セルフロック式の膝やアキレス腱のリンク機構などを含みます。試作は Segs4Vets の退役軍人が装着して実演しました。2011年、その仕事で Cade Prize for Innovation and Invention の最終候補（Final Four）になりました。前庭動的傾斜計 Vestibular Dynamic Inclinometer（米国特許第9,524,268号、権利者は UF Research Foundation）の共同発明者でもあります。IHMC から生まれた Boardwalk Robotics では約4年、人型ロボット Nadia の3D設計研究に取り組みました。それ以前は、マクドネル・ダグラス・アストロノーティクスでロケット計画の設計・製図の監督インターンをし、フロリダ大学で建築の3Dモデリングに携わり、自家用操縦士の免許を持っています。いまはペンサコーラ州立大学で CNC 加工と溶接・加工を学び、同校 Operation Next プログラムの最初の学生です。Xobotix Technologies では研究メンターを務めています。マイクの前に置くのは、生物に着想を得た弾性波ロボティクスです。歩行を助ける外骨格、羽ばたき飛行の機体、エクストリームスポーツの装備、脚式の乗り物、災害救助の人型ロボット、そして宇宙ミッション。教えることと講演を好み、第2回は彼が導くロボティクスの深掘りです。",
       "guest.kicker": "ゲストになる",
       "guest.title": "何年もかかって身につけたことを、持ってきてください。",
       "guest.lead": "つくる人、科学者、教師、音楽家、そして時間をかけて何かを学んだ人。英語、日本語、または両方で。",
@@ -224,44 +238,194 @@
       "footer.place": "ペンサコーラ · ドイツ · 東京",
       "footer.rss": "RSS",
       "footer.yt": "YouTube の @TheBenedictBoys は、すでに使われています。ほかの番組アカウントは、まだ取得の途中です。",
-      "footer.fine": "制作は、David Patchanian が所有するフロリダ州の会社、ミライ・プロダクションズ LLC。ホストは David Patchanian、Julian Wiesbaden、Johnny Godowski。なぜ “The Benedict Boys”？ [プレースホルダ — 名前の由来は、チームがここに書きます。] 日本語はネイティブ確認前の草案です。仮のサイトは GitHub Pages。予定ドメイン thebenedictboys.com は、資金のあと。",
+      "footer.fine": "制作は、David Patchanian が所有するフロリダ州の会社、ミライ・プロダクションズ LLC。ホストは David Patchanian、ジュリアン・コンプリックス、ジョニー・C・ゴドウスキー。なぜ “The Benedict Boys”？ [プレースホルダ — 名前の由来は、チームがここに書きます。] 日本語はネイティブ確認前の草案です。仮のサイトは GitHub Pages。予定ドメイン thebenedictboys.com は、資金のあと。",
+      "form.name": "お名前",
+      "form.email": "メール",
+      "form.reason": "用件",
+      "form.reason.hello": "挨拶",
+      "form.reason.press": "取材・協力",
+      "form.reason.news": "便りの希望",
+      "form.reason.else": "その他",
+      "form.message": "メッセージ",
+      "form.city": "都市・国",
+      "form.affil": "所属（任意）",
+      "form.lang": "言語",
+      "form.lang.en": "English",
+      "form.lang.ja": "日本語",
+      "form.lang.both": "両方",
+      "form.topic": "お話したいこと",
+      "form.links": "リンク",
       "jp.banner": "このサイトの日本語は草案です。ネイティブチェック待ちです（要ネイティブ確認）。"
+    },
+    de: {
+      "nav.home": "Start",
+      "nav.about": "Über uns",
+      "nav.episodes": "Episoden",
+      "nav.guest": "Gast werden",
+      "nav.contact": "Kontakt",
+      "hero.kicker": "Pensacola · Deutschland · Tokio",
+      "hero.tagline": "Signale aus der Twilight Zone.",
+      "hero.lede": "Drei Gastgeber. Je zwei können sich hinsetzen und aufnehmen. Gäste kommen dazu, wenn der Stuhl bereitsteht. Die Fähigkeiten entstehen in Pensacola und gehen dann hinaus in die Welt.",
+      "hero.listen": "Hören — demnächst",
+      "hero.guest": "Gast werden",
+      "sub.label": "Abonnieren bei",
+      "sub.apple": "Apple Podcasts",
+      "sub.spotify": "Spotify",
+      "sub.youtube": "YouTube",
+      "home.mission.kicker": "Das Testfeld",
+      "home.mission.title": "In Pensacola aufbauen. Hinaustragen.",
+      "home.mission.b": "Pensacola ist das Testfeld der Twilight Zone: Hier bauen David, Julian und Johnny ihre Fähigkeiten und ihr Wissen auf, tragen diese Arbeit dann ins Ausland, begegnen Menschen und holen sie nach und nach in den Kreis. Je zwei der drei können planmäßig aufnehmen. Ein Gast kommt dazu, wenn einer verabredet ist. Der Kompass bleibt: Einklang mit der Welt, nicht Zerstörung.",
+      "route.pcola.who": "Johnny",
+      "route.pcola.t": "Pensacola",
+      "route.pcola.b": "Das Testfeld der Twilight Zone. David und Julian haben sich hier kennengelernt. Johnny bleibt und hält den Tisch zu Hause.",
+      "route.de.who": "Julian",
+      "route.de.t": "Wiesbaden, Deutschland",
+      "route.de.b": "Julian ist in Wiesbaden, Deutschland, ansässig. Er und David haben sich in Pensacola kennengelernt. Sobald David in Tokio ist, sind beide im Ausland.",
+      "route.tyo.who": "David",
+      "route.tyo.t": "Tokio",
+      "route.tyo.b": "David ist auf dem Weg hierher.",
+      "home.formats.kicker": "Wie wir aufnehmen",
+      "home.formats.title": "Drei Formen, die ein Gespräch annehmen kann",
+      "home.f1.t": "Interview",
+      "home.f1.b": "Ein langes Gespräch. Zuerst hören wir zu. Einen Vortrag verlangen wir nicht.",
+      "home.f2.t": "Folge von unterwegs",
+      "home.f2.b": "Aufnahme von einer Straße, aus einer Werkstatt, aus einem stillen Zimmer — auch aus Tokio.",
+      "home.f3.t": "Wissenschaft in der Tiefe",
+      "home.f3.b": "Zuerst Alltagssprache, dann die echten Begriffe. Beides ist eine Form von Respekt.",
+      "home.hosts.kicker": "Der Tisch",
+      "home.hosts.title": "Drei Gastgeber",
+      "home.hosts.note": "Produziert von Mirai Productions LLC, einer Firma in Florida, die David Patchanian gehört.",
+      "host.role": "Gastgeber",
+      "host.david": "Er bringt die internationalen Gäste. Er und Julian haben sich in Pensacola kennengelernt. Er ist auf dem Weg nach Tokio. Gründer von Chance Robotics LLC.",
+      "host.julian": "Die medizinische Stimme der Sendung. Er ist in Wiesbaden, Hessen, Deutschland, ansässig, arbeitet mit den Helios Kliniken und hat eine medizinische Ausbildung über die Carl Remigius Medical School. Er und David haben sich in Pensacola kennengelernt. Er ist der Deutschland-Halt auf der Route.",
+      "host.johnny": "Die Stimme für Robotik und Ingenieurwesen, mit Sitz in Pensacola. Als Robotik-Konstrukteur mit einem B.S. in Elektrotechnik arbeitete er am IHMC an FastRunner, einem von der DARPA finanzierten, vom Strauß inspirierten Laufroboter, und später etwa vier Jahre bei Boardwalk Robotics an 3D-Entwurfsstudien für den humanoiden Roboter Nadia. Er entwarf passive Exoskelette und ist Miterfinder von zwei US-Patenten. Er hält die Heimatbasis des Testfelds, und Folge 2 ist seine Vertiefung.",
+      "host.more": "Mehr über die Sendung",
+      "home.eps.kicker": "Demnächst",
+      "home.eps.title": "Die ersten drei",
+      "ep1.kicker": "Folge 1 · Demnächst",
+      "ep1.t": "Der Pilot",
+      "ep1.b": "David und Julian eröffnen die Sendung auf Boden, den beide kennen: Extremsport, Medizin und technologische Innovation.",
+      "ep2.kicker": "Folge 2 · Demnächst",
+      "ep2.t": "Johnny führt",
+      "ep2.b": "Gastgeber. Eine Robotik-Vertiefung von Johnny C. Godowski, möglicherweise auch mit etwas biblischer Archäologie.",
+      "ep3.kicker": "Folge 3 · Demnächst",
+      "ep3.t": "Gast wird noch bekannt gegeben",
+      "ep3.b": "Ein Gast aus Tokio. David wird die Person treffen und einladen. Der Name kommt später.",
+      "eps.soon": "Demnächst",
+      "eps.kicker": "Episoden",
+      "eps.title": "Noch nichts zum Abspielen.",
+      "eps.lede": "Drei Folgen sind geplant. Keine ist aufgenommen, also gibt es keine Daten und keine Hörlinks. Wenn das Audio da ist, liegt es hier.",
+      "notify.kicker": "Startliste",
+      "notify.title": "Zuerst hören.",
+      "notify.b": "Die Liste ist noch nicht angeschlossen. Wir speichern oder senden nichts von dem, was Sie eingeben.",
+      "notify.email": "E-Mail",
+      "notify.send": "Benachrichtigt mich",
+      "notify.status": "Noch nicht angeschlossen. Ihre Adresse wurde weder gespeichert noch gesendet.",
+      "home.cta.title": "Ziehen Sie einen Stuhl heran.",
+      "home.cta.b": "Die ersten drei Folgen kommen demnächst. Wenn Sie eine Geschichte haben, die an diesen Tisch gehört, oder nur hallo sagen wollen, schreiben Sie uns.",
+      "about.kicker": "Über uns",
+      "about.title": "Signale aus der Twilight Zone.",
+      "about.lead": "Drei Gastgeber. Ein Testfeld in Pensacola. Ein Tisch, der reist. David und Julian haben sich dort kennengelernt. Julian ist in Wiesbaden, Deutschland, ansässig. Johnny bleibt. David geht nach Tokio.",
+      "about.mission": "Fähigkeiten und Wissen in Pensacola aufbauen, sie dann ins Ausland tragen, Menschen begegnen und sie nach und nach in den Kreis holen. Je zwei Gastgeber können planmäßig aufnehmen. Gäste kommen dazu, wenn es verabredet ist. Der Kompass rückt nicht: der Einklang der Menschheit mit der ganzen Schöpfung, nicht Zerstörung.",
+      "about.produce": "Die Sendung wird von Mirai Productions LLC produziert, einer Firma in Florida, die David Patchanian gehört. Die Gastgeber sind David Patchanian, Julian Comprix und Johnny C. Godowski.",
+      "about.name.t": "Warum „The Benedict Boys“?",
+      "about.name.b": "[Platzhalter — das Team schreibt die Herkunft des Namens hierhin.]",
+      "about.tokyo.t": "Tokio",
+      "about.tokyo.b": "David ist auf dem Weg nach Tokio, um mit neuen Freunden in Japan eine internationale Gästekultur zu öffnen. Julian ist schon im Ausland, in Wiesbaden, Deutschland. Johnny hält Pensacola. Einige Folgen werden vor Ort aufgenommen: eine Werkstatt, eine Straße, ein stilles Zimmer.",
+      "about.jp": "Eine muttersprachliche Person prüft jede öffentliche japanische Zeile, bevor wir sie als endgültig behandeln. Entwürfe auf dieser Seite sind entsprechend gekennzeichnet.",
+      "about.david": "Gastgeber. Er und Julian haben sich in Pensacola kennengelernt. Gründer von Chance Robotics. Er ist auf dem Weg nach Tokio.",
+      "about.johnny": "Johnny C. Godowski ist die Stimme der Sendung für Robotik und Ingenieurwesen, und er hält Pensacola, die Heimatbasis des Testfelds. Als Robotik-Konstrukteur mit einem B.S. in Elektrotechnik und weiterem Studium in Maschinenbau und Bauingenieurwesen verbrachte er Jahre am Florida Institute for Human and Machine Cognition mit FastRunner, einem von der DARPA finanzierten, vom Strauß inspirierten Laufroboter. Das Projekt war dreimal auf dem Discovery Channel und in FOX’ Nature Knows Best zu sehen. Er baute ein Handwerkzeug für den humanoiden Roboter Atlas im DARPA-Robotics-Challenge-Team des IHMC und ist Miterfinder des FastRunner Limb Articulation System (US 9,283,673, zugewiesen an das IHMC). Er entwarf passive Exoskelette, darunter ein selbstverriegelndes Knie und ein Achillessehnen-Gestänge, und ein Prototyp wurde von einem Veteranen mit Segs4Vets getragen und vorgeführt. 2011 machte ihn diese Arbeit zum Final-Four-Finalisten des Cade Prize for Innovation and Invention. Er ist außerdem Miterfinder des Vestibular Dynamic Inclinometer (US 9,524,268, zugewiesen an die UF Research Foundation). Etwa vier Jahre bei Boardwalk Robotics, einer Ausgründung des IHMC, gingen in 3D-Entwurfsstudien für den humanoiden Roboter Nadia. Zuvor war er Praktikant für leitende Konstruktion und technisches Zeichnen bei McDonnell Douglas Astronautics an einem Raketenprojekt, machte architektonische 3D-Modelle an der University of Florida und wurde lizenzierter Privatpilot. Jetzt ist er in CNC-Bearbeitung sowie Schweißen und Fertigung am Pensacola State College, als erster Student im Programm Operation Next, und Forschungsmentor bei Xobotix Technologies. Was er ans Mikrofon bringt, ist bioinspirierte Elastic-Wave-Robotik: Exoskelette, die Menschen beim Gehen helfen, Fluggeräte mit Schlagflug, Ausrüstung für Extremsport, Fahrzeuge auf Beinen, Humanoide für die Katastrophenhilfe und Missionen im Weltraum. Er unterrichtet und spricht gern öffentlich, deshalb ist Folge 2 seine Robotik-Vertiefung.",
+      "guest.kicker": "Gast werden",
+      "guest.title": "Bringen Sie mit, was Sie Jahre gekostet hat.",
+      "guest.lead": "Macher, Wissenschaftler, Lehrkräfte, Musiker und Menschen, die etwas langsam gelernt haben. Englisch, Japanisch oder beides.",
+      "guest.body": "Ein Gespräch, kein Vortrag. Wir schicken ein einseitiges Blatt, einen kurzen Fragebogen und — nachdem eine Anwältin oder ein Anwalt ihn geprüft hat — eine Aufnahme-Freigabe. Sie sehen einen Schnitt, in dem Sie vorkommen, zu einem Zeitplan, den wir schriftlich vereinbaren.",
+      "guest.note": "Dieses Formular nutzt keinen Server. Es öffnet einen Entwurf in Ihrer Mail-App an hello@thebenedictboys.com. Dieses Postfach öffnet, wenn die Domain registriert ist. Wenn ein Entwurf fehlschlägt, schreiben Sie dem Gastgeber, der Sie eingeladen hat.",
+      "guest.expect": "Was Sie erwartet",
+      "guest.m1": "Ein veröffentlichtes Interview dauert üblicherweise 45–70 Minuten.",
+      "guest.m2": "Aus der Ferne oder persönlich.",
+      "guest.m3": "Nehmen Sie bitte, wenn Sie können, lokal eine Sicherung auf.",
+      "guest.m4": "Kein überraschendes Video, wenn wir nur Audio vereinbart haben.",
+      "guest.jp.t": "Auch auf Japanisch.",
+      "guest.jp.b": "Gäste dürfen ihre Anfrage auf Japanisch schreiben. Japanisch, das wir veröffentlichen, verwenden wir erst nach einer Prüfung durch Muttersprachler.",
+      "guest.ep2.t": "Wie ein Gast hineinpasst",
+      "guest.ep2.b": "Je zwei der drei Gastgeber können aufnehmen. Ein Gast kommt dazu, wenn einer verabredet ist. Folge 2 ist ein Gespräch der Gastgeber: Johnny führt eine Robotik-Vertiefung. Der Tokio-Gast für Folge 3 wird noch bekannt gegeben.",
+      "contact.kicker": "Kontakt",
+      "contact.title": "Schreiben Sie in Ihrer eigenen Mail-App.",
+      "contact.lead": "Ein öffentliches Postfach öffnet mit der Domain. Bis dahin setzt dieses Formular nur einen Entwurf auf. Auf einem Server wird nichts gespeichert.",
+      "contact.address": "Vorgesehene Adresse: hello@thebenedictboys.com. Vorgesehene Seite: thebenedictboys.com. Beides wartet auf Finanzierung und eine Domain-Registrierung. Diese Ausgabe auf GitHub Pages ist das vorläufige Zuhause.",
+      "contact.news.t": "Newsletter",
+      "contact.news.b": "Eine echte Liste öffnet nach der Finanzierung. Wir kaufen keine. Um jetzt einen Menschen zu erreichen, nutzen Sie das Formular und wählen Sie Interesse am Newsletter. Das Feld auf dieser Seite ist diese Liste nicht.",
+      "contact.social.t": "Kanäle der Sendung",
+      "contact.social.b": "Werden noch beansprucht. Bevorzugt @thebenedictboys. Auf YouTube ist @TheBenedictBoys vergeben.",
+      "contact.hosts": "Gastgeber",
+      "form.send": "E-Mail-Entwurf öffnen",
+      "form.reset": "Leeren",
+      "notfound.kicker": "404",
+      "notfound.title": "Diese Seite hat den Tisch verpasst.",
+      "notfound.back": "Zurück zur Sendung",
+      "footer.place": "Pensacola · Deutschland · Tokio",
+      "footer.rss": "RSS",
+      "footer.yt": "Auf YouTube ist @TheBenedictBoys vergeben. Andere Kanäle der Sendung werden noch beansprucht.",
+      "footer.fine": "Produziert von Mirai Productions LLC, einer Firma in Florida, die David Patchanian gehört. Gastgeber sind David Patchanian, Julian Comprix und Johnny C. Godowski. Warum „The Benedict Boys“? [Platzhalter — das Team schreibt die Herkunft des Namens hierhin.] Der japanische Text ist ein Entwurf und wartet auf eine Prüfung durch Muttersprachler. Vorläufige Seite auf GitHub Pages; vorgesehene Domain thebenedictboys.com nach der Finanzierung.",
+      "form.name": "Name",
+      "form.email": "E-Mail",
+      "form.reason": "Anlass",
+      "form.reason.hello": "Nur ein Hallo",
+      "form.reason.press": "Presse / Partnerschaft",
+      "form.reason.news": "Interesse am Newsletter",
+      "form.reason.else": "Etwas anderes",
+      "form.message": "Nachricht",
+      "form.city": "Stadt und Land",
+      "form.affil": "Zugehörigkeit (optional)",
+      "form.lang": "Sprache",
+      "form.lang.en": "Englisch",
+      "form.lang.ja": "Japanisch",
+      "form.lang.both": "Beides",
+      "form.topic": "Worüber möchten Sie sprechen?",
+      "form.links": "Links (Seite, Arbeit, Kanäle)",
+      "jp.banner": "Der japanische Text auf dieser Seite ist ein Entwurf und wartet auf eine Prüfung durch Muttersprachler (要ネイティブ確認)."
     }
   };
 
   const year = document.querySelector("[data-year]");
   if (year) year.textContent = String(new Date().getFullYear());
 
+  const LANGS = ["en", "de", "ja"];
+
   function langNow() {
-    return document.documentElement.lang === "ja" ? "ja" : "en";
+    const lang = document.documentElement.lang;
+    return LANGS.includes(lang) ? lang : "en";
   }
 
   function apply(lang) {
+    if (!LANGS.includes(lang)) lang = "en";
     const dict = I18N[lang] || I18N.en;
-    document.documentElement.lang = lang === "ja" ? "ja" : "en";
+    document.documentElement.lang = lang;
     document.querySelectorAll("[data-i18n]").forEach((el) => {
       const key = el.getAttribute("data-i18n");
       if (dict[key]) el.textContent = dict[key];
     });
-    const btn = document.getElementById("lang-toggle");
-    if (btn) {
-      btn.textContent = lang === "ja" ? "EN" : "日本語";
-      btn.setAttribute("aria-label", lang === "ja" ? "Switch to English" : "日本語に切り替える");
-    }
+    const groupLabel = { en: "Language", de: "Sprache", ja: "言語" };
+    document.querySelectorAll(".lang-switch").forEach((group) => {
+      group.setAttribute("aria-label", groupLabel[lang]);
+      group.querySelectorAll("[data-lang]").forEach((btn) => {
+        const on = btn.getAttribute("data-lang") === lang;
+        btn.setAttribute("aria-pressed", on ? "true" : "false");
+      });
+    });
     try { localStorage.setItem("bb-lang", lang); } catch (e) {}
   }
 
   const saved = (function () {
     try { return localStorage.getItem("bb-lang"); } catch (e) { return null; }
   })();
-  apply(saved === "ja" ? "ja" : "en");
+  apply(LANGS.includes(saved) ? saved : "en");
 
-  const toggle = document.getElementById("lang-toggle");
-  if (toggle) {
-    toggle.addEventListener("click", function () {
-      apply(langNow() === "ja" ? "en" : "ja");
+  document.querySelectorAll(".lang-switch [data-lang]").forEach((btn) => {
+    btn.addEventListener("click", function () {
+      apply(btn.getAttribute("data-lang"));
     });
-  }
+  });
 
   const header = document.querySelector("header.site");
   function onScroll() {
