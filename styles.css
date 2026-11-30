@@ -209,6 +209,7 @@ header.site.scrolled .lang{color:var(--gold);border-color:rgba(243,234,223,.35)}
 }
 .host-card img{width:100%;border-radius:16px;aspect-ratio:1;object-fit:cover;background:var(--ink)}
 .host-card .bio{margin:.35rem 0 .7rem;color:var(--muted)}
+.host-links{display:flex;flex-wrap:wrap;gap:.35rem 1rem;margin:0}
 .text-link{font-weight:500}
 .placeholder-note{font-size:.85rem;color:var(--muted);font-style:italic}
 
