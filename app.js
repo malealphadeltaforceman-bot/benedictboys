@@ -100,7 +100,7 @@
       "guest.title": "Bring the thing that took you years.",
       "guest.lead": "Makers, scientists, teachers, musicians, and people who learned something slowly. English, Japanese, or both.",
       "guest.body": "A conversation, not a lecture. We will send a one-page sheet, a short questionnaire, and — after an attorney reviews it — a recording release. You will see a cut that features you, on a timetable we agree in writing.",
-      "guest.note": "This form does not use a server. It opens a draft in your mail app to hello@thebenedictboys.com. That inbox opens when the domain is registered. If a draft fails, write to the host who invited you.",
+      "guest.note": "This form does not use a server. It opens a draft in your mail app to malealphadeltaforceman@gmail.com. That inbox opens when the domain is registered. If a draft fails, write to the host who invited you.",
       "guest.expect": "What to expect",
       "guest.m1": "A published interview is typically 45–70 minutes.",
       "guest.m2": "Remote or in person.",
@@ -113,7 +113,7 @@
       "contact.kicker": "Contact",
       "contact.title": "Write it in your own mail app.",
       "contact.lead": "A public inbox opens with the domain. Until then, this form only composes a draft. Nothing is stored on a server.",
-      "contact.address": "Intended address: hello@thebenedictboys.com. Intended site: thebenedictboys.com. Both wait on funding and a domain registration. This GitHub Pages edition is the temporary home.",
+      "contact.address": "Intended address: malealphadeltaforceman@gmail.com. Intended site: thebenedictboys.com. Both wait on funding and a domain registration. This GitHub Pages edition is the temporary home.",
       "contact.news.t": "Newsletter",
       "contact.news.b": "A real list opens after funding. We will not buy one. To reach a person now, use the form and choose Newsletter interest. The box on this page is not that list.",
       "contact.social.t": "Show handles",
@@ -303,7 +303,7 @@
       "guest.title": "何年もかかって身につけたことを、持ってきてください。",
       "guest.lead": "つくる人、科学者、教師、音楽家、そして時間をかけて何かを学んだ人。英語、日本語、または両方で。",
       "guest.body": "講演ではなく、対話です。一枚の案内、短い質問票、そして弁護士の確認を経た録音の同意書をお送りします。あなたが映るカットは、書面で決めた日程で見ていただきます。",
-      "guest.note": "このフォームはサーバーを使いません。お使いのメールアプリで、hello@thebenedictboys.com 宛の下書きを開きます。その受信箱は、ドメイン取得後に開きます。下書きが開かないときは、招待したホストに書いてください。",
+      "guest.note": "このフォームはサーバーを使いません。お使いのメールアプリで、malealphadeltaforceman@gmail.com 宛の下書きを開きます。その受信箱は、ドメイン取得後に開きます。下書きが開かないときは、招待したホストに書いてください。",
       "guest.expect": "当日まで",
       "guest.m1": "公開するインタビューは、だいたい45〜70分です。",
       "guest.m2": "遠隔、または対面。",
@@ -316,7 +316,7 @@
       "contact.kicker": "連絡",
       "contact.title": "ご自身のメールアプリで、書いてください。",
       "contact.lead": "公開の受信箱は、ドメインと一緒に開きます。それまでは、このフォームは下書きを作るだけです。サーバーには何も残りません。",
-      "contact.address": "予定のアドレスは hello@thebenedictboys.com。予定のサイトは thebenedictboys.com。どちらも、資金とドメイン登録を待っています。いまの居場所は、この GitHub Pages です。",
+      "contact.address": "予定のアドレスは malealphadeltaforceman@gmail.com。予定のサイトは thebenedictboys.com。どちらも、資金とドメイン登録を待っています。いまの居場所は、この GitHub Pages です。",
       "contact.news.t": "便り",
       "contact.news.b": "本物のリストは、資金のあとで開きます。リストは買いません。今すぐ人に届けるなら、上のフォームで「便りの希望」を選んでください。このページの箱は、そのリストではありません。",
       "contact.social.t": "番組のアカウント",
@@ -506,7 +506,7 @@
       "guest.title": "Bringen Sie mit, was Sie Jahre gekostet hat.",
       "guest.lead": "Macher, Wissenschaftler, Lehrkräfte, Musiker und Menschen, die etwas langsam gelernt haben. Englisch, Japanisch oder beides.",
       "guest.body": "Ein Gespräch, kein Vortrag. Wir schicken ein einseitiges Blatt, einen kurzen Fragebogen und — nachdem eine Anwältin oder ein Anwalt ihn geprüft hat — eine Aufnahme-Freigabe. Sie sehen einen Schnitt, in dem Sie vorkommen, zu einem Zeitplan, den wir schriftlich vereinbaren.",
-      "guest.note": "Dieses Formular nutzt keinen Server. Es öffnet einen Entwurf in Ihrer Mail-App an hello@thebenedictboys.com. Dieses Postfach öffnet, wenn die Domain registriert ist. Wenn ein Entwurf fehlschlägt, schreiben Sie dem Gastgeber, der Sie eingeladen hat.",
+      "guest.note": "Dieses Formular nutzt keinen Server. Es öffnet einen Entwurf in Ihrer Mail-App an malealphadeltaforceman@gmail.com. Dieses Postfach öffnet, wenn die Domain registriert ist. Wenn ein Entwurf fehlschlägt, schreiben Sie dem Gastgeber, der Sie eingeladen hat.",
       "guest.expect": "Was Sie erwartet",
       "guest.m1": "Ein veröffentlichtes Interview dauert üblicherweise 45–70 Minuten.",
       "guest.m2": "Aus der Ferne oder persönlich.",
@@ -519,7 +519,7 @@
       "contact.kicker": "Kontakt",
       "contact.title": "Schreiben Sie in Ihrer eigenen Mail-App.",
       "contact.lead": "Ein öffentliches Postfach öffnet mit der Domain. Bis dahin setzt dieses Formular nur einen Entwurf auf. Auf einem Server wird nichts gespeichert.",
-      "contact.address": "Vorgesehene Adresse: hello@thebenedictboys.com. Vorgesehene Seite: thebenedictboys.com. Beides wartet auf Finanzierung und eine Domain-Registrierung. Diese Ausgabe auf GitHub Pages ist das vorläufige Zuhause.",
+      "contact.address": "Vorgesehene Adresse: malealphadeltaforceman@gmail.com. Vorgesehene Seite: thebenedictboys.com. Beides wartet auf Finanzierung und eine Domain-Registrierung. Diese Ausgabe auf GitHub Pages ist das vorläufige Zuhause.",
       "contact.news.t": "Newsletter",
       "contact.news.b": "Eine echte Liste öffnet nach der Finanzierung. Wir kaufen keine. Um jetzt einen Menschen zu erreichen, nutzen Sie das Formular und wählen Sie Interesse am Newsletter. Das Feld auf dieser Seite ist diese Liste nicht.",
       "contact.social.t": "Kanäle der Sendung",
@@ -668,7 +668,7 @@
       const lines = [];
       data.forEach((value, key) => { lines.push(key + ": " + value); });
       const subject = mailForm.dataset.subject || "The Benedict Boys";
-      const mailto = "mailto:hello@thebenedictboys.com?subject=" +
+      const mailto = "mailto:malealphadeltaforceman@gmail.com?subject=" +
         encodeURIComponent(subject) + "&body=" + encodeURIComponent(lines.join("\n"));
       window.location.href = mailto;
     });
