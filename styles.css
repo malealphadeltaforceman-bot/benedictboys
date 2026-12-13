@@ -70,6 +70,10 @@ header.site{
   backdrop-filter:blur(16px);
   border-bottom:1px solid var(--line);
 }
+header.site::after{
+  content:"";position:absolute;left:0;right:0;bottom:0;height:1px;
+  background:linear-gradient(90deg,#e86bff,#7ef6ff);opacity:.75;pointer-events:none;
+}
 .nav{
   display:flex;align-items:center;justify-content:space-between;
   gap:.75rem;padding:.75rem 0;
@@ -288,6 +292,34 @@ footer .kicker{color:var(--gold)}
 .platform-list .platform{border-color:rgba(243,234,223,.22)}
 .fine{font-size:.8rem;color:rgba(243,234,223,.62);max-width:58em;margin:0}
 .footer-note{font-size:.82rem;color:rgba(243,234,223,.7);margin:.7rem 0 0}
+.family-lockup{
+  display:inline-flex;align-items:center;gap:.5rem;
+  text-decoration:none;color:inherit;max-width:16rem;
+}
+.family-lockup img{width:34px;height:34px;border-radius:50%;object-fit:cover;flex:0 0 auto}
+.family-lockup span{font-size:.72rem;letter-spacing:.02em;line-height:1.2}
+.venture-tag{
+  margin:0 0 .15rem;color:#7ef6ff;letter-spacing:.14em;text-transform:uppercase;
+  font-size:.68rem;font-weight:500;
+}
+.family{
+  color:var(--cream);
+  background-color:#07010f;
+  background-image:
+    linear-gradient(rgba(126,246,255,.08) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(126,246,255,.08) 1px, transparent 1px);
+  background-size:28px 28px;
+}
+.family h2,.family .kicker{color:#7ef6ff}
+.family .lede{color:#d5d0e6}
+.venture-grid{display:grid;gap:.8rem}
+.venture-card{
+  background:rgba(7,1,15,.72);border:1px solid rgba(232,107,255,.4);
+  border-radius:16px;padding:1rem 1.05rem;
+}
+.venture-card h3{font-size:1.15rem;margin:0 0 .3rem}
+.venture-card p{margin:0 0 .7rem;color:#d5d0e6}
+.venture-card a{color:#7ef6ff}
 .more-from{margin:0 0 1.5rem}
 .more-links{display:flex;flex-wrap:wrap;gap:.35rem 1.1rem;list-style:none;padding:0;margin:.45rem 0 0}
 .more-links a{color:var(--gold)}
@@ -310,7 +342,11 @@ footer .kicker{color:var(--gold)}
   .lost{grid-template-columns:auto 1fr}
   .poster img{min-height:420px}
 }
+@media (min-width:720px){
+  .venture-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
 @media (min-width:960px){
+  .venture-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
   .hero-grid{
     grid-template-columns:minmax(0,1fr) minmax(340px,48vw);
     min-height:calc(100svh - 4.6rem);align-items:stretch;
