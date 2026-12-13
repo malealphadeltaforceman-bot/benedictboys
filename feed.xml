@@ -8,6 +8,7 @@
 -->
 <rss version="2.0"
      xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"
+     xmlns:podcast="https://podcastindex.org/namespace/1.0"
      xmlns:content="http://purl.org/rss/1.0/modules/content/"
      xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
@@ -15,6 +16,7 @@
     <link>https://malealphadeltaforceman-bot.github.io/benedictboys/</link>
     <language>en</language>
     <copyright>d.plomatic robotics LLC</copyright>
+    <podcast:funding url="https://malealphadeltaforceman-bot.github.io/benedictboys/sponsor.html">Sponsor the show</podcast:funding>
     <description>The Benedict Boys is an international conversation show hosted by David Patchanian, Julian Comprix, and Johnny C. Godowski. Pensacola is the twilight-zone testbed. Julian is based in Wiesbaden, Germany. David heads to Tokyo, Japan. A production of d.plomatic robotics LLC.</description>
     <itunes:summary>The Benedict Boys is an international conversation show hosted by David Patchanian, Julian Comprix, and Johnny C. Godowski. Pensacola is the twilight-zone testbed. Julian is based in Wiesbaden, Germany. David heads to Tokyo, Japan. A production of d.plomatic robotics LLC.</itunes:summary>
     <itunes:author>David Patchanian, Julian Comprix, and Johnny C. Godowski</itunes:author>

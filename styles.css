@@ -288,6 +288,12 @@ footer .kicker{color:var(--gold)}
 .platform-list .platform{border-color:rgba(243,234,223,.22)}
 .fine{font-size:.8rem;color:rgba(243,234,223,.62);max-width:58em;margin:0}
 .footer-note{font-size:.82rem;color:rgba(243,234,223,.7);margin:.7rem 0 0}
+.more-from{margin:0 0 1.5rem}
+.more-links{display:flex;flex-wrap:wrap;gap:.35rem 1.1rem;list-style:none;padding:0;margin:.45rem 0 0}
+.more-links a{color:var(--gold)}
+.related{margin:.55rem 0 0}
+.signup-note{font-size:.85rem;color:var(--muted);margin:.7rem 0 0}
+.ml-embedded{margin-top:.7rem;max-width:36rem}
 
 @media (prefers-reduced-motion:no-preference){
   .ep-card,.host-card,.card,.ep-row,.btn{transition:transform .25s ease,border-color .25s ease,background .2s ease,color .2s ease}
