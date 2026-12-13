@@ -17,8 +17,8 @@
     <language>en</language>
     <copyright>d.plomatic robotics LLC</copyright>
     <podcast:funding url="https://malealphadeltaforceman-bot.github.io/benedictboys/sponsor.html">Sponsor the show</podcast:funding>
-    <description>The Benedict Boys is an international conversation show hosted by David Patchanian, Julian Comprix, and Johnny C. Godowski. Pensacola is the twilight-zone testbed. Julian is based in Wiesbaden, Germany. David heads to Tokyo, Japan. A production of d.plomatic robotics LLC.</description>
-    <itunes:summary>The Benedict Boys is an international conversation show hosted by David Patchanian, Julian Comprix, and Johnny C. Godowski. Pensacola is the twilight-zone testbed. Julian is based in Wiesbaden, Germany. David heads to Tokyo, Japan. A production of d.plomatic robotics LLC.</itunes:summary>
+    <description>The Benedict Boys is a podcast on frontier technology, hosted by David Patchanian, Julian Comprix, and Johnny C. Godowski. Space and aerospace, artificial intelligence and machine intelligence, robotics, and smart systems. Medicine and extreme sports are the human side. A production of d.plomatic robotics LLC.</description>
+    <itunes:summary>The Benedict Boys is a podcast on frontier technology, hosted by David Patchanian, Julian Comprix, and Johnny C. Godowski. Space and aerospace, artificial intelligence and machine intelligence, robotics, and smart systems. Medicine and extreme sports are the human side. A production of d.plomatic robotics LLC.</itunes:summary>
     <itunes:author>David Patchanian, Julian Comprix, and Johnny C. Godowski</itunes:author>
     <itunes:owner>
       <itunes:name>d.plomatic robotics LLC</itunes:name>
@@ -28,6 +28,7 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Society &amp; Culture"/>
     <itunes:category text="Science"/>
+    <itunes:category text="Technology"/>
     <itunes:image href="https://malealphadeltaforceman-bot.github.io/benedictboys/cover-3000.jpg"/>
     <image>
       <url>https://malealphadeltaforceman-bot.github.io/benedictboys/cover-3000.jpg</url>

@@ -128,7 +128,7 @@ header.site.scrolled .lang[aria-pressed="true"]{color:var(--ink);background:var(
 .tagline{
   font-family:Fraunces,serif;font-style:italic;font-weight:450;
   font-size:clamp(1.25rem,2.4vw,1.7rem);color:var(--cream);
-  margin:0 0 1rem;max-width:18em;
+  margin:0 0 1rem;max-width:22em;
 }
 .stage .lede{color:rgba(243,234,223,.82);margin:0 0 1.5rem}
 .poster{margin:0}
@@ -312,6 +312,33 @@ footer .kicker{color:var(--gold)}
 }
 .family h2,.family .kicker{color:#7ef6ff}
 .family .lede{color:#d5d0e6}
+.cover-grid{display:grid;gap:.8rem}
+.cover-card{
+  position:relative;
+  background-color:var(--card);
+  background-image:
+    linear-gradient(rgba(126,246,255,.09) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(126,246,255,.09) 1px, transparent 1px);
+  background-size:22px 22px;
+  border:1px solid var(--line);
+  border-radius:16px;
+  padding:1.05rem 1.05rem 1.15rem;
+  overflow:hidden;
+}
+.cover-card::before{
+  content:"";position:absolute;left:0;right:0;top:0;height:2px;
+  background:linear-gradient(90deg,#e86bff,#7ef6ff);
+}
+.cover-icon{width:46px;height:46px;margin:0 0 .65rem;display:block}
+.cover-card h3{font-size:1.18rem;margin:0 0 .35rem}
+.cover-card p{margin:0;color:var(--muted)}
+.topic-line,
+.ep-row p.topic-line,
+.ep-card p.topic-line{
+  margin:.15rem 0 .35rem;
+  font-size:.72rem;letter-spacing:.11em;text-transform:uppercase;font-weight:500;
+  color:var(--gold-text);
+}
 .venture-grid{display:grid;gap:.8rem}
 .venture-card{
   background:rgba(7,1,15,.72);border:1px solid rgba(232,107,255,.4);
@@ -328,8 +355,8 @@ footer .kicker{color:var(--gold)}
 .ml-embedded{margin-top:.7rem;max-width:36rem}
 
 @media (prefers-reduced-motion:no-preference){
-  .ep-card,.host-card,.card,.ep-row,.btn{transition:transform .25s ease,border-color .25s ease,background .2s ease,color .2s ease}
-  .ep-card:hover,.host-card:hover,.card:hover,.ep-row:hover{transform:translateY(-4px);border-color:var(--gold)}
+  .ep-card,.host-card,.card,.cover-card,.ep-row,.btn{transition:transform .25s ease,border-color .25s ease,background .2s ease,color .2s ease}
+  .ep-card:hover,.host-card:hover,.card:hover,.cover-card:hover,.ep-row:hover{transform:translateY(-4px);border-color:var(--gold)}
 }
 
 @media (min-width:720px){
@@ -343,10 +370,10 @@ footer .kicker{color:var(--gold)}
   .poster img{min-height:420px}
 }
 @media (min-width:720px){
-  .venture-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .cover-grid,.venture-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
 }
 @media (min-width:960px){
-  .venture-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .cover-grid,.venture-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
   .hero-grid{
     grid-template-columns:minmax(0,1fr) minmax(340px,48vw);
     min-height:calc(100svh - 4.6rem);align-items:stretch;
